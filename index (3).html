@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <body>
+      <meta charset="UTF-8">
+      <meta name="viewport"content="width=device-width, initial-scale=1.0" />
+      <title>Document </title>
+    <button id="orderBtn">Place Order</button>
+
+<p id="orderStatus">Waiting for your order...</p>
+  
+ 
+
+ 
+     <script>
+     //let temperature = 30;
+   //  check the temperature 
+  //
+  //
+  //
+  //if ( temperature >= 30) {
+     //console.log (" it's hot ");
+     
+  // }
+ //  else if (temperature <= 20){
+   // console.log (" it's cold ");
+
+  // }
+  // else {
+    // console.log (" it's warm ")
+  // }
+   //
+   //
+   //
+//
+//
+//
+//let password ="1234";
+     //let username ="admin";
+    // if ( username === "admin"&& password === "1234"){
+   //    console.log ("Login successful")
+   //}
+  //   else {
+       //console.log ("Wrong username or password");
+   //  }
+ // function showwelcomeMessage() {
+//  alert (" welcome to Nova market! ");
+ // } 
+//  showwelcomeMessage();
+//  showwelcomeMessage();
+ // showwelcomeMessage();
+// function showproduct ( product, price ) {
+   //alert(`product: ${product} |price:$${price}`)ة
+// }
+ //showproduct ("Laptop", 15000);
+// showproduct ("Headphones", 1200
+
+// استدعاء الفانكشن مرتين واختبارها
+//let compChoice1 = pickComputerNumber();
+//let compChoice2 = pickComputerNumber();
+ // 1. تعريف الدالة
+// 1. دالة لتوليد رقم عشوائي للكمبيوتر من 1 إلى 3
+//function pickComputerNumber() {
+   // return Math.floor(Math.random() * 3) + 1;
+//}
+
+// 2. دالة لمقارنة رقم اللاعب برقم الكمبيوتر وتحديد الفائز
+//function checkWinner(playerNumber, computerNumber) {
+//    if (playerNumber > computerNumber) {
+       // return "You Win! ";
+  ///  } else if (playerNumber < computerNumber) {
+ //       return "You Lose! "
+//    } else {
+      //  return "It is a Tie! ";
+  //  }
+///}
+
+// 3. دالة اللعبة الرئيسية لتشغيل اللعبة وعرض النتيجة
+///function playGame(playerNumber) {
+    // جميع المتغيرات محليّة (Local Scope)
+ ///   let computerNumber = pickComputerNumber();
+ //   let result = checkWinner(playerNumber, computerNumber);
+    
+    // عرض الرسالة
+//    alert(`You chose ${playerNumber}, Computer chose ${computerNumber}, ${result}`);
+//}
+
+//const orderBtn = document.getElementById("orderBtn");
+
+//const orderStatus = document.getElementById("orderStatus");
+
+//orderBtn.addEventListener("click", function() {
+
+   // orderStatus.textContent = "Order placed! Preparing your meal ";
+
+//});
+
+ 
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جدول متابعة شهر رجب</title>
+  <style>
+    :root {
+      --bg-color: #f4f6f0;
+      --card-bg: #ffffff;
+      --primary: #4a6b5d;
+      --primary-light: #e6eee9;
+      --accent: #c59b5f;
+      --white-day-bg: #fff8e7;
+      --text-color: #2d3732;
+      --border-color: #dce2de;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 15px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    header h1 {
+      color: var(--primary);
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    .dua-box {
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 5px;
+      border-right: 4px solid var(--accent);
+    }
+
+    .progress-section {
+      margin: 15px 0 20px;
+    }
+
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 14px;
+      background: var(--border-color);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #6c9684);
+      transition: width 0.3s ease;
+      border-radius: 10px;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    thead {
+      background-color: var(--primary);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+    }
+
+    th, td {
+      padding: 10px 6px;
+      border: 1px solid var(--border-color);
+    }
+
+    th {
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafbfa;
+    }
+
+    /* تمييز الأيام البيض 13 و 14 و 15 */
+    tbody tr.white-day {
+      background-color: var(--white-day-bg) !important;
+      font-weight: 600;
+    }
+
+    .day-cell {
+      font-weight: bold;
+      color: var(--primary);
+      white-space: nowrap;
+      position: sticky;
+      right: 0;
+      background-color: inherit;
+      z-index: 1;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      accent-color: var(--primary);
+      vertical-align: middle;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+      font-size: 0.85rem;
+    }
+
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .legend-color {
+      width: 16px;
+      height: 16px;
+      background: var(--white-day-bg);
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .btn-reset {
+      background-color: #c94a4a;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn-reset:hover {
+      background-color: #a83838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>جدول متابعة شهر رجب</h1>
+      <div class="dua-box">
+        «اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَشَعْبَانَ، وَبَلِّغْنَا رَمَضَانَ»
+      </div>
+    </header>
+
+    <div class="progress-section">
+      <div class="progress-info">
+        <span>نسبة الإنجاز الكلية</span>
+        <span id="progress-text">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>اليوم</th>
+            <th>الفجر</th>
+            <th>الظهر</th>
+            <th>العصر</th>
+            <th>المغرب</th>
+            <th>العشاء</th>
+            <th>الضحى</th>
+            <th>الوتر</th>
+            <th>أذكار الصباح</th>
+            <th>أذكار المساء</th>
+            <th>الاستغفار</th>
+            <th>الصلاة على النبي ﷺ</th>
+            <th>وِرد القرآن</th>
+          </tr>
+        </thead>
+        <tbody id="tracker-body">
+          <!-- سيتم توليد الـ 30 يوم تلقائياً هنا -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="controls">
+      <div class="legend">
+        <span class="legend-color"></span>
+        <span>الأيام البيض (13 - 14 - 15)</span>
+      </div>
+      <button class="btn-reset" id="reset-btn">إعادة ضبط الجدول</button>
+    </div>
+  </div>
+
+  <script>
+    const columns = [
+      'fajr', 'dhuhr', 'asr', 'maghrib', 'isha',
+      'duha', 'witr', 'morning_azkar', 'evening_azkar',
+      'istighfar', 'salawat', 'quran'
+    ];
+    const totalDays = 30;
+    const whiteDays = [13, 14, 15];
+    const storageKey = 'rajab_tracker_data_v1';
+
+    const tbody = document.getElementById('tracker-body');
+    const progressFill = document.getElementById('progress-fill');
+    const progressText = document.getElementById('progress-text');
+    const resetBtn = document.getElementById('reset-btn');
+
+    // جلب البيانات المحفوظة أو إنشاء كائن فارغ
+    let savedData = JSON.parse(localStorage.getItem(storageKey)) || {};
+
+    // توليد صفوف الـ 30 يوم
+    function buildTable() {
+      tbody.innerHTML = '';
+
+      for (let day = 1; day <= totalDays; day++) {
+        const tr = document.createElement('tr');
+        if (whiteDays.includes(day)) {
+          tr.classList.add('white-day');
+        }
+
+        // عمود رقم اليوم
+        const dayTd = document.createElement('td');
+        dayTd.classList.add('day-cell');
+        dayTd.textContent = whiteDays.includes(day) ? `${day} (أبيض)` : day;
+        tr.appendChild(dayTd);
+
+        // أعمدة العبادات
+        columns.forEach(col => {
+          const td = document.createElement('td');
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+
+          const id = `day-${day}-${col}`;
+          checkbox.id = id;
+          checkbox.checked = !!savedData[id];
+
+          checkbox.addEventListener('change', () => {
+            savedData[id] = checkbox.checked;
+            localStorage.setItem(storageKey, JSON.stringify(savedData));
+            updateProgress();
+          });
+
+          td.appendChild(checkbox);
+          tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+      }
+
+      updateProgress();
+    }
+
+    // تحديث شريط التقدم
+    function updateProgress() {
+      const totalCheckboxes = totalDays * columns.length;
+      const checkedCount = document.querySelectorAll('#tracker-body input[type="checkbox"]:checked').length;
+      const percentage = Math.round((checkedCount / totalCheckboxes) * 100);
+
+      progressFill.style.width = `${percentage}%`;
+      progressText.textContent = `${percentage}% (${checkedCount} من ${totalCheckboxes})`;
+    }
+
+    // زر إعادة الضبط
+    resetBtn.addEventListener('click', () => {
+      if (confirm('هل أنتِ متأكدة من مسح جميع علامات الصح والبدء من جديد؟')) {
+        savedData = {};
+        localStorage.removeItem(storageKey);
+        document.querySelectorAll('#tracker-body input[type="checkbox"]').forEach(cb => {
+          cb.checked = false;
+        });
+        updateProgress();
+      }
+    });
+
+    buildTable();
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جدول متابعة شهر رجب</title>
+  <style>
+    :root {
+      --bg-color: #f4f6f0;
+      --card-bg: #ffffff;
+      --primary: #4a6b5d;
+      --primary-light: #e6eee9;
+      --accent: #c59b5f;
+      --white-day-bg: #fff8e7;
+      --text-color: #2d3732;
+      --border-color: #dce2de;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 15px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    header h1 {
+      color: var(--primary);
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    .dua-box {
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 5px;
+      border-right: 4px solid var(--accent);
+    }
+
+    .progress-section {
+      margin: 15px 0 20px;
+    }
+
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: var(--primary);
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 14px;
+      background: var(--border-color);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #6c9684);
+      transition: width 0.3s ease;
+      border-radius: 10px;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    thead {
+      background-color: var(--primary);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+    }
+
+    th, td {
+      padding: 10px 6px;
+      border: 1px solid var(--border-color);
+    }
+
+    th {
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafbfa;
+    }
+
+    /* تمييز الأيام البيض 13 و 14 و 15 */
+    tbody tr.white-day {
+      background-color: var(--white-day-bg) !important;
+      font-weight: 600;
+    }
+
+    .day-cell {
+      font-weight: bold;
+      color: var(--primary);
+      white-space: nowrap;
+      position: sticky;
+      right: 0;
+      background-color: inherit;
+      z-index: 1;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      accent-color: var(--primary);
+      vertical-align: middle;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+      font-size: 0.85rem;
+    }
+
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .legend-color {
+      width: 16px;
+      height: 16px;
+      background: var(--white-day-bg);
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .btn-reset {
+      background-color: #c94a4a;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn-reset:hover {
+      background-color: #a83838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>جدول متابعة شهر رجب</h1>
+      <div class="dua-box">
+        «اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَشَعْبَانَ، وَبَلِّغْنَا رَمَضَانَ»
+      </div>
+    </header>
+
+    <div class="progress-section">
+      <div class="progress-info">
+        <span>نسبة الإنجاز الكلية</span>
+        <span id="progress-text">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>اليوم</th>
+            <th>الفجر</th>
+            <th>الظهر</th>
+            <th>العصر</th>
+            <th>المغرب</th>
+            <th>العشاء</th>
+            <th>الضحى</th>
+            <th>الوتر</th>
+            <th>أذكار الصباح</th>
+            <th>أذكار المساء</th>
+            <th>الاستغفار</th>
+            <th>الصلاة على النبي ﷺ</th>
+            <th>وِرد القرآن</th>
+          </tr>
+        </thead>
+        <tbody id="tracker-body">
+          <!-- سيتم توليد الـ 30 يوم تلقائياً هنا -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="controls">
+      <div class="legend">
+        <span class="legend-color"></span>
+        <span>الأيام البيض (13 - 14 - 15)</span>
+      </div>
+      <button class="btn-reset" id="reset-btn">إعادة ضبط الجدول</button>
+    </div>
+  </div>
+
+  <script>
+    const columns = [
+      'fajr', 'dhuhr', 'asr', 'maghrib', 'isha',
+      'duha', 'witr', 'morning_azkar', 'evening_azkar',
+      'istighfar', 'salawat', 'quran'
+    ];
+    const totalDays = 30;
+    const whiteDays = [13, 14, 15];
+    const storageKey = 'rajab_tracker_data_v1';
+
+    const tbody = document.getElementById('tracker-body');
+    const progressFill = document.getElementById('progress-fill');
+    const progressText = document.getElementById('progress-text');
+    const resetBtn = document.getElementById('reset-btn');
+
+    // جلب البيانات المحفوظة أو إنشاء كائن فارغ
+    let savedData = JSON.parse(localStorage.getItem(storageKey)) || {};
+
+    // توليد صفوف الـ 30 يوم
+    function buildTable() {
+      tbody.innerHTML = '';
+
+      for (let day = 1; day <= totalDays; day++) {
+        const tr = document.createElement('tr');
+        if (whiteDays.includes(day)) {
+          tr.classList.add('white-day');
+        }
+
+        // عمود رقم اليوم
+        const dayTd = document.createElement('td');
+        dayTd.classList.add('day-cell');
+        dayTd.textContent = whiteDays.includes(day) ? `${day} (أبيض)` : day;
+        tr.appendChild(dayTd);
+
+        // أعمدة العبادات
+        columns.forEach(col => {
+          const td = document.createElement('td');
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+
+          const id = `day-${day}-${col}`;
+          checkbox.id = id;
+          checkbox.checked = !!savedData[id];
+
+          checkbox.addEventListener('change', () => {
+            savedData[id] = checkbox.checked;
+            localStorage.setItem(storageKey, JSON.stringify(savedData));
+            updateProgress();
+          });
+
+          td.appendChild(checkbox);
+          tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+      }
+
+      updateProgress();
+    }
+
+    // تحديث شريط التقدم
+    function updateProgress() {
+      const totalCheckboxes = totalDays * columns.length;
+      const checkedCount = document.querySelectorAll('#tracker-body input[type="checkbox"]:checked').length;
+      const percentage = Math.round((checkedCount / totalCheckboxes) * 100);
+
+      progressFill.style.width = `${percentage}%`;
+      progressText.textContent = `${percentage}% (${checkedCount} من ${totalCheckboxes})`;
+    }
+
+    // زر إعادة الضبط
+    resetBtn.addEventListener('click', () => {
+      if (confirm('هل أنتِ متأكدة من مسح جميع علامات الصح والبدء من جديد؟')) {
+        savedData = {};
+        localStorage.removeItem(storageKey);
+        document.querySelectorAll('#tracker-body input[type="checkbox"]').forEach(cb => {
+          cb.checked = false;
+        });
+        updateProgress();
+      }
+    });
+
+    buildTable();
+  </script>
+
+</body>
+</html>
+
+  
+      </script >
+     
+    </body>
+  </head>
+</html>
